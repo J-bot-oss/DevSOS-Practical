@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="DevSOS is a beginner computing troubleshooting project. Milestone 1 contains four guide placeholders; detailed instructions are not yet validated.">
+  <meta name="description" content="Beginner troubleshooting guides for Git, Python and npm, with platform-specific steps and official sources. Full platform trials and learner review are pending.">
   <title>Troubleshooting Guides | DevSOS</title>
   <link rel="stylesheet" href="styles.css">
   <script src="guides.js" defer></script>
@@ -21,8 +21,8 @@
   <main id="main" class="wrap" tabindex="-1">
     <p class="eyebrow">Guide library</p>
     <h1>Troubleshooting Guides</h1>
-    <p class="intro">Choose a technology, then choose the error you see. There are four guide entries in this first milestone.</p>
-    <div class="notice"><p><strong>Guide content is incomplete and unvalidated.</strong> These entries show the planned structure. They do not yet provide troubleshooting instructions.</p></div>
+    <p class="intro">Choose a technology, then choose the error you see. Each guide explains the problem, gives safe checks and shows how to verify the result.</p>
+    <div class="notice"><p><strong>Use the steps for your operating system.</strong> Read commands before running them in your own terminal; this website does not run commands. The guides have been checked against linked official documentation. Full platform troubleshooting trials and learner review are still pending. Expected results below are examples, not recorded test results.</p></div>
     <section class="selector" id="guide-selector" aria-labelledby="selector-heading" hidden>
       <h2 id="selector-heading">Find a guide</h2>
       <p id="selector-help" class="help">Changing either selection updates the entries below. Choose “All categories” and “All guides in this category” to see all four.</p>
@@ -33,43 +33,105 @@
       <p class="status" id="selection-status" role="status" aria-live="polite" aria-atomic="true"></p>
     </section>
     <noscript><p>JavaScript is off. All four guide entries are shown below; the category selector requires JavaScript.</p></noscript>
-    <article class="guide" id="git-command-not-found" data-category="git" aria-labelledby="git-command-not-found-heading">
-      <span class="badge">Placeholder · Not validated</span>
-      <h2 id="git-command-not-found-heading">Git command not found</h2>
-      <section><h3>What the error means</h3><p>Pending: a plain-language explanation of this error and the situations in which it appears.</p></section>
-      <section><h3>Possible cause</h3><p>Pending: a checked explanation of a possible cause and any relevant operating-system differences.</p></section>
-      <section><h3>Steps to try</h3><ol><li>Pending: prerequisites and safe checks before making changes.</li><li>Pending: numbered troubleshooting instructions for the selected problem.</li></ol></section>
-      <section><h3>Check the result</h3><p>Pending: the expected result, how to verify it and what to do if the problem remains.</p></section>
-      <section><h3>Sources and validation</h3><p>Pending: source references, test environment and tool versions, actual results and review. No troubleshooting steps have been validated for this entry.</p></section>
+    <article class="guide" id="git-command-not-found" data-category="git" aria-labelledby="git-command-not-found-heading" tabindex="-1">
+      <span class="badge">Platform trials pending</span>
+      <h2 id="git-command-not-found-heading">Git command not found / git is not recognized</h2>
+      <section><h3>Error message</h3><p>PowerShell may show <code>git: The term 'git' is not recognized</code>. In macOS/Linux shells you may see <code>git: command not found</code> or <code>command not found: git</code>. Exact wording varies by shell.</p></section>
+      <section><h3>What the error means</h3><p>Your terminal cannot find Git, the program used to track changes to project files. The error happens before Git examines your project, so changing project folders usually will not fix it.</p></section>
+      <section><h3>Likely causes</h3><ul><li>Git is not installed in this operating system.</li><li>Its program folder is missing from PATH, the list of places a terminal searches for commands.</li><li>Your terminal or editor still has the environment from before installation.</li><li>Git is available in Git Bash but not PowerShell, or is installed on Windows while you are using a separate WSL/Linux environment.</li></ul></section>
+      <section><h3>Numbered troubleshooting steps</h3><ol>
+        <li>Try <code>git --version</code> with two ordinary hyphens. If it prints a Git version, Git works in this terminal; check the spelling of your original command.</li>
+        <li>Check command lookup. A path means a command was found. No result or a not-found error means this shell did not locate it.
+          <p class="platform">Windows PowerShell</p><pre><code>Get-Command git -All</code></pre>
+          <p class="platform">macOS / Linux terminal (bash or zsh)</p><pre><code>command -v git</code></pre>
+        </li>
+        <li>If Git is absent, follow <a href="https://git-scm.com/book/en/v2/Getting-Started-Installing-Git">Git's installation instructions</a>. Windows: use Git for Windows and choose its setup option for command-line and third-party software access. macOS: the first <code>git --version</code> may offer Apple's Command Line Tools installation. Linux: use your distribution's documented Git package method. Ask the lab administrator if installation is restricted.</li>
+        <li>Close and reopen your terminal, and restart the code editor if using its integrated terminal. Repeat the checks. If Git works only in Git Bash, revisit the Windows installer configuration for command-line access. If lookup shows an unexpected location or still fails, ask a tutor to check the real installation and PATH rather than adding guessed paths.</li>
+      </ol></section>
+      <section><h3>Verification command and expected result</h3><p>Same command in Windows PowerShell and macOS/Linux:</p><pre><code>git --version</code></pre><p>Expected: <code>git version</code> followed by a version number. The number varies by installation. This confirms command availability, not repository or GitHub access. If it still fails, keep the exact error and lookup result for your tutor.</p></section>
+      <section><h3>Common mistakes</h3><ul><li>Assuming a GitHub account or editor extension installs the Git command.</li><li>Copying prompt characters such as <code>$</code> or <code>PS&gt;</code> into the command.</li><li>Reinstalling repeatedly without reopening the terminal, or replacing the entire PATH instead of checking it.</li></ul></section>
+      <section><h3>Official documentation and review status</h3><ul><li><a href="https://git-scm.com/book/en/v2/Getting-Started-Installing-Git">Git: Installing Git</a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_command_precedence">PowerShell: command lookup and PATH</a></li></ul><p>Documentation checked on 25 November 2026. Missing-installation and PATH repair trials remain pending on all listed platforms. Expected outputs above are not recorded installation results.</p></section>
     </article>
-    <article class="guide" id="not-a-git-repository" data-category="git" aria-labelledby="not-a-git-repository-heading">
-      <span class="badge">Placeholder · Not validated</span>
+    <article class="guide" id="not-a-git-repository" data-category="git" aria-labelledby="not-a-git-repository-heading" tabindex="-1">
+      <span class="badge">Platform trials pending</span>
       <h2 id="not-a-git-repository-heading">fatal: not a git repository</h2>
-      <section><h3>What the error means</h3><p>Pending: a plain-language explanation of this error and the situations in which it appears.</p></section>
-      <section><h3>Possible cause</h3><p>Pending: a checked explanation of a possible cause and any relevant operating-system differences.</p></section>
-      <section><h3>Steps to try</h3><ol><li>Pending: prerequisites and safe checks before making changes.</li><li>Pending: numbered troubleshooting instructions for the selected problem.</li></ol></section>
-      <section><h3>Check the result</h3><p>Pending: the expected result, how to verify it and what to do if the problem remains.</p></section>
-      <section><h3>Sources and validation</h3><p>Pending: source references, test environment and tool versions, actual results and review. No troubleshooting steps have been validated for this entry.</p></section>
+      <section><h3>Error message</h3><p>On Windows PowerShell or macOS/Linux: <code>fatal: not a git repository (or any of the parent directories): .git</code>. Some environments add filesystem-boundary information.</p></section>
+      <section><h3>What the error means</h3><p>Git is running, but it cannot find repository information for your current folder. A repository stores project history using metadata usually called <code>.git</code>. Git checks the current folder and its parents, not every project on your computer.</p></section>
+      <section><h3>Likely causes</h3><ul><li>The terminal is in your home folder, a parent folder or another project.</li><li>You downloaded a ZIP or copied files without Git metadata.</li><li>This is an intentionally new project that has not been initialized.</li><li>The original repository metadata is missing or damaged.</li></ul></section>
+      <section><h3>Numbered troubleshooting steps</h3><ol>
+        <li>Check your current folder and list hidden items. Do not delete or move anything.
+          <p class="platform">Windows PowerShell</p><pre><code>Get-Location
+Get-ChildItem -Force</code></pre>
+          <p class="platform">macOS / Linux terminal</p><pre><code>pwd
+ls -a</code></pre>
+        </li>
+        <li>Enter the intended project folder. Replace the example path with your actual project path and keep quotes around paths with spaces. Enter the project folder, not the <code>.git</code> folder.
+          <p class="platform">Windows PowerShell — example path</p><pre><code>Set-Location "C:\Users\YourName\Projects\my-project"</code></pre>
+          <p class="platform">macOS / Linux terminal — example path</p><pre><code>cd "$HOME/Projects/my-project"</code></pre>
+        </li>
+        <li>Run the verification commands below. If they work, the original issue was the folder location. Repository commands also work in its subfolders. In a linked working tree, <code>.git</code> may be a file rather than a directory; do not replace it.</li>
+        <li>If this was a ZIP or remote course project, obtain the correct clone URL from the owner and follow the official cloning instructions into a new, separate folder. Preserve your current files and compare local work before replacing anything. Cloning needs network access and may need permission; do not share tokens or passwords.</li>
+        <li>Only for an intentionally new local project with no history to recover: confirm you are in its intended root, then run <code>git init</code> (same on both platforms). This creates metadata; it does not recover previous history. For missing or damaged metadata in an existing project, ask the owner or tutor about a backup instead of initializing over it.</li>
+      </ol></section>
+      <section><h3>Verification commands and expected result</h3><p>Windows PowerShell and macOS/Linux, from the intended project folder:</p><pre><code>git rev-parse --is-inside-work-tree
+git status</code></pre><p>Expected: the first prints <code>true</code>; the second reports repository status, often with a branch and changed or untracked files. A new repository may have no commits yet. A clean working tree is not required. If the fatal error remains, recheck the folder and project origin before changing files.</p></section>
+      <section><h3>Common mistakes</h3><ul><li>Running <code>git init</code> in a home folder or a parent of unrelated projects.</li><li>Assuming a source ZIP contains repository history.</li><li>Deleting <code>.git</code>, resetting files or forcing changes to fix a folder-location error. These checks do not need any of those actions.</li></ul></section>
+      <section><h3>Official documentation and review status</h3><ul><li><a href="https://git-scm.com/book/en/v2/Git-Basics-Getting-a-Git-Repository">Git: initializing and cloning repositories</a></li><li><a href="https://git-scm.com/docs/git-rev-parse">Git: work-tree detection</a></li><li><a href="https://git-scm.com/docs/git-status">Git: interpreting status</a></li></ul><p>Documentation checked on 25 November 2026. Recovery, cloning and new-project trials on Windows, macOS and Linux remain pending. Expected outputs are not recorded recovery results.</p></section>
     </article>
-    <article class="guide" id="python-command-not-found" data-category="python" aria-labelledby="python-command-not-found-heading">
-      <span class="badge">Placeholder · Not validated</span>
-      <h2 id="python-command-not-found-heading">Python command not found</h2>
-      <section><h3>What the error means</h3><p>Pending: a plain-language explanation of this error and the situations in which it appears.</p></section>
-      <section><h3>Possible cause</h3><p>Pending: a checked explanation of a possible cause and any relevant operating-system differences.</p></section>
-      <section><h3>Steps to try</h3><ol><li>Pending: prerequisites and safe checks before making changes.</li><li>Pending: numbered troubleshooting instructions for the selected problem.</li></ol></section>
-      <section><h3>Check the result</h3><p>Pending: the expected result, how to verify it and what to do if the problem remains.</p></section>
-      <section><h3>Sources and validation</h3><p>Pending: source references, test environment and tool versions, actual results and review. No troubleshooting steps have been validated for this entry.</p></section>
+    <article class="guide" id="python-command-not-found" data-category="python" aria-labelledby="python-command-not-found-heading" tabindex="-1">
+      <span class="badge">Platform trials pending</span>
+      <h2 id="python-command-not-found-heading">Python command not found / python is not recognized</h2>
+      <section><h3>Error message</h3><p>PowerShell may show <code>python: The term 'python' is not recognized</code>. macOS/Linux may show <code>python: command not found</code> or <code>command not found: python</code>. Windows may instead suggest installing Python from the Microsoft Store.</p></section>
+      <section><h3>What the error means</h3><p>The terminal cannot start Python using the name you typed. Python runs Python programs. Command names differ between systems: a missing <code>python</code> command does not always mean Python 3 is absent.</p></section>
+      <section><h3>Likely causes</h3><ul><li>Python is not installed or cannot be found through PATH.</li><li>Your system uses <code>python3</code> or the Windows <code>py</code> command instead.</li><li>The terminal still has the environment from before installation.</li><li>A Windows app execution alias points to the Store rather than your intended Python, or the intended project environment is not selected.</li></ul></section>
+      <section><h3>Numbered troubleshooting steps</h3><ol>
+        <li>Try your platform's version checks one at a time. On Windows try the second if the first fails; both do not have to be present.
+          <p class="platform">Windows PowerShell</p><pre><code>python --version
+py -3 --version</code></pre>
+          <p class="platform">macOS / Linux terminal</p><pre><code>python3 --version</code></pre>
+          <p>If a check prints <code>Python 3.</code> followed by a version, use that working command for the verification below and your Python 3 coursework. On Windows, <code>py -3</code> explicitly selects Python 3 when available.</p>
+        </li>
+        <li>If none works, inspect command lookup. A path helps identify the installation; a Store alias alone is not proof of a usable runtime.
+          <p class="platform">Windows PowerShell</p><pre><code>Get-Command python, py -All -ErrorAction SilentlyContinue</code></pre>
+          <p class="platform">macOS / Linux terminal</p><pre><code>command -v python3</code></pre>
+        </li>
+        <li>If Python is absent, follow the official platform instructions below. Windows: use the Python install manager from python.org and its setup guidance; older installations may offer Add Python to PATH. macOS: use a supported python.org installer. Linux: use your distribution's documented Python 3 package. Ask the lab administrator on restricted devices. Do not remove the operating system's Python or create system-wide aliases to hide version mismatches.</li>
+        <li>Restart your terminal and editor, then repeat the checks. If Windows still opens the Store, compare Manage app execution aliases in Windows Settings with the official troubleshooting guidance and your chosen installation. If <code>py -3</code> works, use it while resolving the <code>python</code> name. Do not disable aliases indiscriminately: the install manager also uses them.</li>
+        <li>Run the tiny program below using the command that works. If only your editor works, compare its selected interpreter with the terminal's lookup. If nothing works after installation, keep the exact error and ask a tutor before changing PATH repeatedly.</li>
+      </ol></section>
+      <section><h3>Verification command and expected result</h3>
+        <p class="platform">Windows PowerShell — choose the command whose version check worked</p><pre><code>python -c "print('Python is ready')"</code></pre><p>Or use the Windows launcher/manager:</p><pre><code>py -3 -c "print('Python is ready')"</code></pre>
+        <p class="platform">macOS / Linux terminal</p><pre><code>python3 -c "print('Python is ready')"</code></pre><p>Expected: <code>Python is ready</code>. This runs a tiny program without creating a file. It checks the interpreter, not course packages or editor configuration.</p>
+      </section>
+      <section><h3>Common mistakes</h3><ul><li>Using <code>python</code> where only <code>python3</code> exists, or assuming <code>py</code> is a standard macOS/Linux command.</li><li>Typing terminal commands at Python's <code>&gt;&gt;&gt;</code> prompt. Enter <code>exit()</code> to return to the terminal first.</li><li>Assuming an editor extension installs Python or a Store shortcut proves it is installed.</li></ul></section>
+      <section><h3>Official documentation and review status</h3><ul><li><a href="https://docs.python.org/3/using/windows.html">Python on Windows: installation, aliases and troubleshooting</a></li><li><a href="https://docs.python.org/3/using/mac.html">Python on macOS</a></li><li><a href="https://docs.python.org/3/using/unix.html">Python on Unix / Linux</a></li></ul><p>Documentation checked on 25 November 2026. Missing-installation, alias/PATH repair and macOS/Linux trials remain pending. Expected outputs are not recorded installation results.</p></section>
     </article>
-    <article class="guide" id="npm-command-not-found" data-category="node" aria-labelledby="npm-command-not-found-heading">
-      <span class="badge">Placeholder · Not validated</span>
-      <h2 id="npm-command-not-found-heading">npm command not found</h2>
-      <section><h3>What the error means</h3><p>Pending: a plain-language explanation of this error and the situations in which it appears.</p></section>
-      <section><h3>Possible cause</h3><p>Pending: a checked explanation of a possible cause and any relevant operating-system differences.</p></section>
-      <section><h3>Steps to try</h3><ol><li>Pending: prerequisites and safe checks before making changes.</li><li>Pending: numbered troubleshooting instructions for the selected problem.</li></ol></section>
-      <section><h3>Check the result</h3><p>Pending: the expected result, how to verify it and what to do if the problem remains.</p></section>
-      <section><h3>Sources and validation</h3><p>Pending: source references, test environment and tool versions, actual results and review. No troubleshooting steps have been validated for this entry.</p></section>
+    <article class="guide" id="npm-command-not-found" data-category="node" aria-labelledby="npm-command-not-found-heading" tabindex="-1">
+      <span class="badge">Platform trials pending</span>
+      <h2 id="npm-command-not-found-heading">npm command not found / npm is not recognized</h2>
+      <section><h3>Error message</h3><p>PowerShell may show <code>npm: The term 'npm' is not recognized</code>. macOS/Linux shells may show <code>npm: command not found</code> or <code>command not found: npm</code>. A message that <code>npm.ps1 cannot be loaded because running scripts is disabled</code> is different: PowerShell found npm but blocked its script.</p></section>
+      <section><h3>What the error means</h3><p>The terminal cannot locate npm, a tool for managing JavaScript packages. npm is usually installed with Node.js. Installing a project package cannot repair a missing npm command because npm must work first.</p></section>
+      <section><h3>Likely causes</h3><ul><li>Node.js and npm are not installed, or npm was omitted.</li><li>The install location is not available through PATH in this terminal.</li><li>Your terminal was open before installation.</li><li>A Node version manager has no active version in this shell, or Windows and WSL have separate installations.</li></ul></section>
+      <section><h3>Numbered troubleshooting steps</h3><ol>
+        <li>Check Node.js and npm separately. These commands are the same on both platforms:
+          <pre><code>node --version
+npm --version</code></pre><p>If both work, the missing-command error is resolved. If Node works but npm does not, check npm's install components and command lookup.</p>
+        </li>
+        <li>Check where each command is found. A missing result identifies what this shell cannot locate.
+          <p class="platform">Windows PowerShell</p><pre><code>Get-Command node, npm, npm.cmd -All -ErrorAction SilentlyContinue</code></pre>
+          <p class="platform">macOS / Linux terminal</p><pre><code>command -v node
+command -v npm</code></pre>
+        </li>
+        <li>If you already use a Node version manager, follow its instructions to select an installed Node version in this shell first. Otherwise follow npm's installation guide below for Node.js and npm together. It recommends a version manager; a supported Node.js LTS installer is another option for Windows/macOS. Linux users should follow the linked platform guidance and confirm npm is included. Use your course's approved method and ask the lab administrator if installation is restricted.</li>
+        <li>Restart your terminal and code editor. Repeat both version checks. If lookup still fails, check your chosen install/version-manager setup rather than appending guessed PATH entries or mixing installation methods.</li>
+        <li>Only if PowerShell reports a blocked <code>npm.ps1</code>, and <code>Get-Command npm.cmd</code> finds the command from your trusted Node installation, try <code>npm.cmd --version</code>. This explicitly selects the Windows command wrapper without changing execution policy. It does not fix an absent installation. Follow your institution's rules on managed computers and ask the administrator if execution remains restricted.</li>
+      </ol></section>
+      <section><h3>Verification commands and expected result</h3><p>Windows PowerShell and macOS/Linux:</p><pre><code>node --version
+npm --version</code></pre><p>Expected: Node prints a version starting with <code>v</code>; npm prints a version number. Numbers vary and do not have to match. For the Windows policy case, use <code>npm.cmd --version</code> instead of the npm check. These commands do not install packages or verify project dependencies. If either fails, keep its exact message for further help.</p></section>
+      <section><h3>Common mistakes</h3><ul><li>Using <code>npm install</code> to try to install a missing npm command.</li><li>Changing execution policy or using administrator privileges for every npm problem.</li><li>Using <code>npm.cmd</code> on macOS/Linux, or confusing a missing-command error with a missing <code>package.json</code> error after npm starts.</li><li>Expecting Windows Node setup to configure a separate WSL/Linux environment.</li></ul></section>
+      <section><h3>Official documentation and review status</h3><ul><li><a href="https://docs.npmjs.com/downloading-and-installing-node-js-and-npm/">npm: install and check Node.js and npm</a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_command_precedence">PowerShell: selecting commands by extension</a></li><li><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies">PowerShell: execution policy background</a></li></ul><p>Documentation checked on 25 November 2026. Missing-installation, version-manager setup, policy-error recovery and macOS/Linux trials remain pending. Version-output examples are not recorded recovery results.</p></section>
     </article>
   </main>
-  <footer><div class="wrap"><p>DevSOS · A computing learning project. Milestone 1: website foundation; guide validation pending.</p></div></footer>
+  <footer><div class="wrap"><p>DevSOS · A computing learning project. Four troubleshooting guides; full platform trials and learner review pending.</p></div></footer>
 </body>
 </html>

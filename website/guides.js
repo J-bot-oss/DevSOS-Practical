@@ -1,4 +1,4 @@
-// Progressive enhancement: all four placeholder entries remain readable without JS.
+// Progressive enhancement: all four guides remain readable without JavaScript.
 "use strict";
 
 const category = document.querySelector("#category");
@@ -17,7 +17,7 @@ function showGuides() {
     guide.hidden = !matching.includes(guide) || (guideSelect.value !== "all" && guide.id !== guideSelect.value);
   });
   const count = guides.filter(guide => !guide.hidden).length;
-  status.textContent = `Showing ${count} ${count === 1 ? "guide entry" : "guide entries"}. Detailed content and validation are pending.`;
+  status.textContent = `Showing ${count} ${count === 1 ? "guide" : "guides"}. Platform troubleshooting trials and learner review are pending.`;
 }
 
 function updateOptions() {
@@ -30,16 +30,42 @@ function updateOptions() {
 
 function selectLinkedGuide() {
   const guide = guides.find(entry => `#${entry.id}` === window.location.hash);
-  if (!guide) return;
+  if (!guide) {
+    // An unknown/cleared guide link should not leave a stale filtered view.
+    // The skip link is different: retain selection when it targets main content.
+    if (window.location.hash !== "#main") {
+      category.value = "all";
+      updateOptions();
+    }
+    return;
+  }
   category.value = guide.dataset.category;
   updateOptions();
   guideSelect.value = guide.id;
   showGuides();
   guide.scrollIntoView();
+  guide.focus({ preventScroll: true });
 }
 
-category.addEventListener("change", updateOptions);
-guideSelect.addEventListener("change", showGuides);
+// Keep the address aligned with selection, without moving keyboard focus or
+// adding a browser-history entry for every arrow-key change in a native select.
+function updateAddress() {
+  const hash = guideSelect.value === "all" ? "" : `#${guideSelect.value}`;
+  try {
+    window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}${hash}`);
+  } catch {
+    // Some browsers restrict history updates for file URLs. Filtering still works.
+  }
+}
+
+category.addEventListener("change", () => {
+  updateOptions();
+  updateAddress();
+});
+guideSelect.addEventListener("change", () => {
+  showGuides();
+  updateAddress();
+});
 window.addEventListener("hashchange", selectLinkedGuide);
 updateOptions();
 selector.hidden = false;
