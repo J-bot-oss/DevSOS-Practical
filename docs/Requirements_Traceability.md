@@ -1,6 +1,6 @@
 # DevSOS requirements to test traceability
 
-As of 27 November 2026. Baseline: `WBS.md`, `Schedule_Summary.md` and the untracked `Risk_Communication_Quality_Plan.md`. Website version includes CSS fix commit `4c5c3d5`, based on `a67cd1f`, plus the reviewed silent-lookup prose clarification in this checkpoint. Tested source hashes identify the actual working copy in the QA evidence.
+As of 27 November 2026. Baseline: `WBS.md`, `Schedule_Summary.md` and `Risk_Communication_Quality_Plan.md` (now committed as `c4b8cd5`). Website version includes CSS fix commit `4c5c3d5`, based on `a67cd1f`, plus the reviewed silent-lookup prose clarification. Tested source hashes identify the actual working copy in the QA evidence.
 
 ## Status definitions
 
@@ -24,7 +24,7 @@ These statuses describe evidence, not percentage completion or approval. A passi
 | M4-L | Same folder: `external-links-results.json` and `external-links-terminal.txt`: 14 distinct documentation URLs returned HTTP 200. Reachability only. |
 | M4-D | `Defect_Retest_Log.md`; M4-D02 is CLOSED/PASS. |
 | M4-R | `evidence/2026-11-27-m4-d02-heading-retest/retest-report.md`, before/after results, terminal logs, screenshots and manifest: 36 layout cases and 44 persistent assertions per after-fix browser passed. |
-| M4-B | `Evidence_Backup_Plan.md`; local pre-fix archive/restore receipt under ignored `docs/local/backups/`. Snapshot refresh and off-device recovery remain pending. |
+| M4-B | `Evidence_Backup_Plan.md`; preserved original archive and versioned v2 submission-preparation paths under ignored `docs/local/backups/`. Use actual receipt for refreshed restore results; off-device recovery/submission remain pending. |
 | M4-T | `templates/Learner_Usability_Test_Template.md` and `templates/Stakeholder_Review_Template.md`: blank templates, no actual trials/approval. |
 
 ## Q01–Q12 acceptance checks
@@ -54,7 +54,7 @@ These statuses describe evidence, not percentage completion or approval. A passi
 | 1.1.2 | Stakeholder/learner arrangements; blank forms only. | PENDING EXTERNAL REVIEW: confirm willingness/authority, consent and availability. |
 | 1.2.1 | WBS, schedule summary/local workbook, budget summary/local workbook exist. | PARTIAL: this QA task does not revalidate workbook formulas, resource estimates or baseline approval. |
 | 1.2.2 | Dated progress update, tests, defects and limitations now available. | PARTIAL: no 24 November issued report/full daily monitoring history or reconciled actual costs established; 30 November report pending. |
-| 1.2.3 | Repository checkpoint M2; private evidence ignore rules; M4-B local restore verification. | PARTIAL: snapshot refresh, off-device copy and submission transfer still pending. |
+| 1.2.3 | Repository checkpoints; private ignore rules; M4-B original and refreshed local snapshot/restore receipts. | PARTIAL: off-device copy and submission transfer pending; any later records need another snapshot. |
 | 1.3.1 | Existing responsive layouts/navigation and M4-V screenshots. | PARTIAL: original three wireframes/navigation baseline due 22 November not found; screenshots are not retrospective wireframes. |
 | 1.3.2 | Consistent guide sections/readable styling and focus implementation. | PARTIAL: implementation exists and M4-D02 is closed; separate original design notes not found. |
 | 1.4.1 | Home purpose and links; M4-P/M4-A normal layouts/navigation pass. | PASS within local-browser test scope. |
@@ -68,3 +68,5 @@ These statuses describe evidence, not percentage completion or approval. A passi
 | 1.6.2 | Templates and planned 30 November review. | PENDING EXTERNAL REVIEW: actual two learner trials and representative decision needed by 1 December. |
 | 1.7.1 | Source and local usage instructions available. | PARTIAL: actual demonstration/file transfer not recorded; due 1 December. |
 | 1.7.2 | Evidence index/progress record/local backup prepared. | PARTIAL: final costs, lessons, archive reconciliation and closure not complete; due 1 December. |
+
+Submission-preparation follow-up: `Submission_Readiness_2026-11-27.md` reconciles the final planned deliverables against every package/Q01–Q12. `Cost_Reconciliation_2026-11-27.md` records unsupported actual costs as unverified, not zero. `Demonstration_Checklist.md` and `Handover_Guide.md` are prepared instructions/templates; actual demonstration, transfer and acceptance remain pending. The named closure draft stays only under ignored `docs/local/`.

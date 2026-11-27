@@ -20,9 +20,15 @@ As of 27 November 2026. This index contains relative locations and evidence scop
 | Traceability and summary | `docs/Requirements_Traceability.md`, `docs/Test_Summary_2026-11-27.md` | All packages/acceptance criteria and honest coverage statuses. |
 | Defects and progress | `docs/Defect_Retest_Log.md`, `docs/Progress_Update_2026-11-27.md`, `docs/Schedule_Summary.md` | Actual known outcomes and remaining dependencies; baseline preserved. |
 | Blank learner/reviewer forms | `docs/templates/` | Templates only. Save actual completed forms in ignored evidence, avoiding unnecessary personal data. |
-| Risk/quality-plan review | `docs/Quality_Plan_Review_2026-11-27.md` | Markdown plan is safe for a separate deliberate staging review; plan itself remains unchanged/untracked. |
-| Local submission-recovery archive | `docs/local/backups/DevSOS_evidence_2026-11-27.zip` | Verified private pre-fix same-disk archive; excludes later D02 fix/retest and documentation corrections. New snapshot and off-device copy pending. |
+| Risk/quality-plan review | `docs/Quality_Plan_Review_2026-11-27.md` | Historical separate review. Plan committed as `c4b8cd5`, including an explicit Pending clarification; this is not stakeholder acceptance. |
+| Local submission-recovery archive | `docs/local/backups/DevSOS_evidence_2026-11-27.zip` | Verified private pre-fix same-disk archive; excludes later D02 fix/retest and documentation corrections. A verified v2 snapshot is listed below; off-device copy remains pending. |
 | Local restore receipt | `docs/local/backups/backup-verification-2026-11-27.json` | Actual archive checksum and 57-file restore/hash check for the original snapshot; later work is not covered. |
+| Cost reconciliation preparation | `docs/Cost_Reconciliation_2026-11-27.md` | Original UGX 50,000 estimate/UGX 15,000 reserve retained; actuals/variance unverified pending supporting records. |
+| Demonstration/handover preparation | `docs/Demonstration_Checklist.md`, `docs/Handover_Guide.md` | Instructions and blank execution checklist; no completed demonstration/transfer or recipient receipt. |
+| All-package final readiness | `docs/Submission_Readiness_2026-11-27.md` | Current 18-package/Q01–Q12 check and exact remaining actions; not final acceptance. |
+| Private closure draft | `docs/local/Closure_Report_Draft_2026-11-27.md` | Named intended-reviewer status supplied by the project owner; actual learner trials, review/acceptance, costs, handover and closure remain pending. Keep private. |
+| Refreshed backup comparison and helper | `evidence/2026-11-27-submission-preparation/` | Explicit old-versus-current inventory, source-integrity and versioned backup preparation; originals preserved. |
+| Refreshed private archive/receipt (v2) | `docs/local/backups/DevSOS_submission_preparation_2026-11-27_v2.zip`, `docs/local/backups/backup-verification-2026-11-27-v2.json` | 102-file snapshot passed CRC and fresh restore/hash verification; includes initial QA, D02 retest and preparation records at creation. Later documentation edits need a new snapshot before submission; off-device copy/transfer pending. |
 
 ## Submission handling
 

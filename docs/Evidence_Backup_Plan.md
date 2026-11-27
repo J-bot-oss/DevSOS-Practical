@@ -15,7 +15,7 @@ Evidence-only helper command: `python evidence/2026-11-27-final-website-qa/backu
 
 ## Verified snapshot and current coverage gap
 
-The receipt records a successful 57-file fresh restore/hash check. The archive checksum and archived contents were reverified during this review. It is a pre-fix snapshot: it excludes the M4-D02 heading retest, CSS fix `4c5c3d5` and later documentation corrections. Preserve it and create a new versioned snapshot/receipt before submission. The original receipt/manifest was not rewritten to imply current coverage.
+The receipt records a successful 57-file fresh restore/hash check. The archive checksum and archived contents were reverified during this review. It is a pre-fix snapshot: it excludes the M4-D02 heading retest, CSS fix `4c5c3d5` and later documentation corrections. Preserve it; a separately verified v2 snapshot is described below, and later changes require another version before submission. The original receipt/manifest was not rewritten to imply current coverage.
 
 ## Remaining off-device and submission steps
 
@@ -25,3 +25,17 @@ The receipt records a successful 57-file fresh restore/hash check. The archive c
 4. Confirm the assessor's required submission format and who may receive private evidence. Use sanitized summaries for wider sharing; never replace originals with redactions.
 
 **Same-disk recovery does not protect against loss of this computer/drive.** Off-device duplication, final submission transfer and retention/deletion arrangements remain pending. GitHub alone does not back up these ignored evidence files. No submission, upload or stakeholder receipt is claimed.
+
+## Submission-preparation refresh on 27 November (v2)
+
+The original archive already contains all eight Windows-validation files and all 28 initial Milestone 4 QA files unchanged. The post-backup addition is the complete **27-file `evidence/2026-11-27-m4-d02-heading-retest/` folder**. Keep the QA folder in the new archive even though it is not missing from the old one. The comparison also identifies changed source/Markdown records; do not relabel the old ZIP as current.
+
+Verified v2 snapshot locations:
+
+- `docs/local/backups/DevSOS_submission_preparation_2026-11-27_v2.zip`
+- `docs/local/backups/backup-verification-2026-11-27-v2.json`
+- Helper and actual comparison/integrity records: `evidence/2026-11-27-submission-preparation/`.
+
+The helper must refuse existing archive/receipt paths. It includes all three earlier evidence folders, the new submission-preparation folder, website files and repository-safe Markdown documents/forms at snapshot time, the private named closure draft, selected original local Word/Excel planning artifacts and the original backup receipt. It excludes ZIP archives, `.git`, debug inspection dumps and unrelated personal artifacts. Original Word/Excel artifacts remain historical originals, not newly reconciled actuals. Private named/planning data makes this a **private assessment backup**, not a public release package.
+
+The v2 receipt records **102 files**, a passing ZIP CRC test and a successful fresh restore/content-hash comparison. The archive checksum and all archived content hashes were reverified during this review. The receipt is stored outside the ZIP. This documentation review makes later portable-path, Pending-status and backup-description edits; those edits are not in the preserved v2 snapshot and require a new version before submission. No off-device copy or upload is implied. Later participant, cost, review, handover or closure records require another versioned snapshot and restore check before submission.
