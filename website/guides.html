@@ -91,7 +91,7 @@ py -3 --version</code></pre>
           <p class="platform">macOS / Linux terminal</p><pre><code>python3 --version</code></pre>
           <p>If a check prints <code>Python 3.</code> followed by a version, use that working command for the verification below and your Python 3 coursework. On Windows, <code>py -3</code> explicitly selects Python 3 when available.</p>
         </li>
-        <li>If none works, inspect command lookup. A path helps identify the installation; a Store alias alone is not proof of a usable runtime.
+        <li>If none works, inspect command lookup. A path helps identify the installation; a Store alias alone is not proof of a usable runtime. In the PowerShell check below, no output means neither command was found. <code>-ErrorAction SilentlyContinue</code> hides lookup errors; the command can still report an unsuccessful exit status.
           <p class="platform">Windows PowerShell</p><pre><code>Get-Command python, py -All -ErrorAction SilentlyContinue</code></pre>
           <p class="platform">macOS / Linux terminal</p><pre><code>command -v python3</code></pre>
         </li>
@@ -117,7 +117,7 @@ py -3 --version</code></pre>
           <pre><code>node --version
 npm --version</code></pre><p>If both work, the missing-command error is resolved. If Node works but npm does not, check npm's install components and command lookup.</p>
         </li>
-        <li>Check where each command is found. A missing result identifies what this shell cannot locate.
+        <li>Check where each command is found. A missing result identifies what this shell cannot locate. In the PowerShell check below, no output means none of the listed commands was found. <code>-ErrorAction SilentlyContinue</code> hides lookup errors; it does not mean a command was found or guarantee a successful exit status.
           <p class="platform">Windows PowerShell</p><pre><code>Get-Command node, npm, npm.cmd -All -ErrorAction SilentlyContinue</code></pre>
           <p class="platform">macOS / Linux terminal</p><pre><code>command -v node
 command -v npm</code></pre>

@@ -42,7 +42,7 @@ Planned progress uses estimated effort hours and elapsed baseline days; it is a 
 
 Actual starts, finishes, percentages, milestone completions, evidence, issues and corrective actions are blank. Current schedule statuses use a fixed reporting date of **19 November 2026**, which can be updated. A blank actual field means no result has been recorded. Finish variance is actual finish minus baseline finish; a positive value means late. The Gantt uses one row per work package, grouped under the seven main deliverables. Blue bars show the baseline; green overlays show recorded progress only when an actual start, percentage and evidence are present. Progress is converted to whole calendar-day equivalents, rounded up, and capped at the actual finish or reporting date. It is an approximation rather than a daily work record. Blue outlines retain the baseline span. Purple diamonds show baseline milestones and green circles show evidenced actual milestone dates; the actual marker replaces the baseline marker when both dates coincide. Activity beyond the 14-day timeline remains visible in dates and variances even though the chart ends on 1 December.
 
-## Decisions still to confirm
+## Original open decisions
 
 - Select the four specific guide topics during requirements gathering.
 - Confirm the representative and at least two volunteer learners, their consent and review availability.
@@ -50,4 +50,22 @@ Actual starts, finishes, percentages, milestone completions, evidence, issues an
 - Review the proposed effort estimates and the two report dates against actual availability.
 - Preserve original dates if work is delayed; record actuals and follow-up actions rather than moving the baseline.
 
-Sources: approved `docs/WBS.md`, matching local Word WBS, and Project Charter draft version 0.1 dated 18 November 2026. No development, testing, feedback or acceptance is claimed by this schedule.
+Sources for the original baseline: approved `docs/WBS.md`, matching local Word WBS, and Project Charter draft version 0.1 dated 18 November 2026. The baseline text above is planning context; the dated update below records later actual evidence separately.
+
+## Actual evidence update on 27 November 2026
+
+The original milestone dates remain unchanged. The existing local workbook is not modified/recalculated in this task; its last documented reporting date is 19 November. Use this section and `Progress_Update_2026-11-27.md` for the current evidence position, rather than treating the old workbook display as current actuals.
+
+| Baseline target | Actual evidence and current status |
+| --- | --- |
+| Requirements record, 19 November | Current topics/scope/test mapping recorded by 27 November in `Requirements_Traceability.md`. Original complete dated requirements baseline not found; do not backdate the new record. |
+| Planning baseline, 21 November | WBS committed 19 November; schedule/budget summaries committed 20 November. Full baseline approval, formula/resource and actual-cost reconciliation not asserted by this update. |
+| Design, 22 November | Working foundation commit dated 25 November. Original wireframes/design-baseline record not found; target completion on 22 November is not evidenced. |
+| Development, 27 November | Four written guides and persistent suite committed/pushed as `a67cd1f` on 27 November. Limited Windows guide validation completed the same date with recorded limitations. Full Q04 recovery/platform coverage remains partial. |
+| Testing/corrections, 29 November | QA run 27 November: persistent suite passes Chrome/Edge, all 14 documentation URLs reachable; original enlarged-text failure retained, later corrected/retested as M4-D02 CLOSED/PASS; coverage gaps remain. Actual finish not recorded. |
+| Review, 30 November | Blank forms prepared. Actual two consenting learner trials and confirmed representative decision remain PENDING EXTERNAL REVIEW, due by 1 December. |
+| Demonstration, handover, closure, 1 December | Source/instructions/evidence index and local backup procedure prepared; actual transfer, final costs, lessons and closure still pending. |
+
+The first progress report was due 24 November; no issued report was found. This update is dated 27 November and does not fill an earlier actual issue date. The next report remains due 30 November. Confirm participants now, retain M4-D02 passing regression evidence for the 29 November testing target, and retain all remaining external dependencies/open criteria at closure. No duration, percentage completion, effort actual, cost or participant reply has been invented.
+
+The four topics are now selected and implemented: Git unavailable, not a Git repository, Python unavailable and npm unavailable. Participant arrangements and the final local-versus-hosted demonstration decision remain unconfirmed. A local demonstration is within scope; paid hosting is not required.
