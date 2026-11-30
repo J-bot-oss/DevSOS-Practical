@@ -61,6 +61,8 @@ Real installation/PATH/alias/version-manager/policy recovery, other-platform tri
 
 ## Transfer and maintenance
 
+Final execution companion: `Final_Handover_Submission_Checklist_2026-11-30.md`. Owner-reported private cloud backup and independently verified retrieved-v6 checksum support backup status only; actual delivered file inventory, recipient access and institutional submission receipt remain separate. v6 predates later documents, so refresh and verify the latest archive/receipt before final transfer. Do not publish private storage paths, receipt metadata or cloud links.
+
 Provide the complete `website/` folder plus this guide and the agreed repository-safe documentation. Keep private receipts, consent, feedback, named review records, raw terminal logs and local archives out of a public website/source handover. Share private assessment evidence only through an explicitly approved private channel. `Evidence_Index.md` records its local locations; Git does not contain those originals.
 
 Use `Demonstration_Checklist.md` for actual demonstration/transfer. Record date, recipient role, version, files transferred, known issues and access confirmation privately. Do not infer handover from this document. If code/content changes, rerun affected tests, retain failures/retests and create a new versioned backup. Preserve original baseline dates and old evidence.

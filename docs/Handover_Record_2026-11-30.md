@@ -15,7 +15,10 @@ Public delivery set: complete `website/` and agreed sanitized project records. P
 | Exact delivered version/file hashes | Candidate hashes available; record actual transferred file hashes when transfer occurs. |
 | Recipient role/channel | PENDING agreement; no personal details published. |
 | Actual transfer/date and recipient access | PENDING. No transfer or receipt inferred from preparation. |
-| Formal acceptance | Owner confirms verbal approval on 27 November; no written sign-off. Q11 authority, exact reviewed version/decision scope and essential-check basis incomplete. Later changes are not accepted by inference. |
-| Off-device recovery | Approved destination and actual copy/hash/read check PENDING; same-disk backup alone is insufficient. |
+| Formal acceptance | Owner reports verbal approval on 27 November of the intended submission website version. No written confirmation; exact shown commit/hash, Q11 authority/scope and essential-check basis unverified. No later-change acceptance inferred. |
+| Backup retrieval | Owner reports private cloud upload/retrieval of v6; independent comparison of supplied local copies confirms matching SHA-256/size and original receipt, with ZIP integrity pass. Raw paths/metadata private. Historical v6 excludes later edits. |
+| Off-device recovery | Upload provenance/remote permissions and off-device disaster restore not independently observed; a retrieved copy on the same drive is not itself off-device protection. Latest-pack archive/receipt refresh, approved storage and retrieval/read check remain required. |
 
 Keep actual named receipt/decision details private. If later records or source change, rerun affected checks and create a new versioned archive with a fresh verification receipt.
+
+Final prepared-versus-transferred inventory and actual completion fields: `Final_Handover_Submission_Checklist_2026-11-30.md`. Fresh working-copy tests: `Final_Checks_2026-11-30.md`. Neither a personal backup upload nor a Git push is assessor handover/submission or authorized closure.

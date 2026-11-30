@@ -10,6 +10,8 @@ Latest clarification: the owner confirms Friday 27 November as the actual demons
 
 Actual date: __________. Delivered commit/version: __________. Uncommitted changes: __________. Browser/version: __________. OS and CSS viewport: __________. Private observation/evidence reference: __________.
 
+The owner's latest account identifies the 27 November verbal approval as relating to the intended submission website version; exact source identity remains unverified. Fresh automated checks and a matching retrieved-backup checksum do not complete any actual-outcome cells below. Use `Final_Handover_Submission_Checklist_2026-11-30.md` for actual transfer/access/submission records.
+
 | Step | Expected observation | Actual outcome / issue reference |
 | --- | --- | --- |
 | Open `website/index.html`, or use the optional loopback server described in the handover guide. | Home loads with its stylesheet and three-page navigation. | __________ |
