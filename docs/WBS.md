@@ -4,9 +4,11 @@
 
 This WBS breaks the DevSOS project into 18 work packages covering planning, design, development, testing and handover. It follows Project Charter version 0.1, dated 18 November 2026. The planned project period is 18 November to 1 December 2026, inclusive.
 
-The completion criteria are planned targets; stakeholder participation and acceptance remain pending. The project manager is responsible for all work packages. The representative and volunteer learners provide input and review once their participation is confirmed.
+The completion criteria are planned targets. As of 29 November 2026, stakeholder consultation feedback is reported received by the project owner, but the expected private consultation folder is missing and its record/transcript could not be reviewed. The interview date remains unconfirmed. Formal acceptance, acceptance authority and two completed consenting learner trials remain pending. See `Feedback_to_Action_2026-11-29.md`. The project manager is responsible for all work packages. The representative and volunteer learners provide input and review once their participation is confirmed.
 
 ## Scope and structure
+
+Current evidence update, 30 November: original learner/observer exports establish Q10's two consenting usability trials (12/12 observed tasks completed; 10 independently, two assisted). Preserve discrepancy/comprehension/session-version/access follow-ups. Formal acceptance remains pending and WBS 1.6.2 remains partial. See `Learner_Evidence_Reconciliation_2026-11-30.md` and `Submission_Readiness_2026-11-30.md`. The 29 November statement above is historical; baseline dates and completion criteria are unchanged.
 
 The seven main deliverables cover the full project scope, including project management and closure. Their work packages separate the outputs so that the same work is not counted twice.
 

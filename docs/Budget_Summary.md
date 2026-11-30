@@ -4,6 +4,10 @@ The editable workbook is stored locally as `docs/local/DevSOS_Project_Budget.xls
 
 ## Provisional planning estimate
 
+Current actuals update, recorded 30 November: the owner confirms no spending and no unpaid project obligations. Owner-reported expenditure is UGX 0 across categories, with UGX 0 contingency usage; total unspent planned budget is UGX 50,000, not revenue/profit or confirmed cash available. See `Cost_Reconciliation_2026-11-30.md`. This does not independently verify transactions or change the original workbook/baseline. The register description below remains historical workbook context.
+
+**Final status:** financial reconciliation finalized on the explicit owner declaration of UGX 0 actual expenditure, UGX 0 contingency usage and no outstanding payments/financial obligations. Independent transaction audit was not performed; this is an evidence limitation, not a pending no-obligation confirmation. The UGX 50,000 underspend is an unspent planned allowance. Original estimates remain unchanged.
+
 | Charter category | Estimate (UGX) |
 | --- | ---: |
 | Development internet/data | 25,000 |

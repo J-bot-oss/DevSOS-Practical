@@ -2,7 +2,11 @@
 
 Prepared 27 November 2026. Source checkpoint at preparation: `c4b8cd5` (includes heading fix `4c5c3d5` and guide clarification). This guide prepares a transfer; it does not establish that a recipient has received or accepted the site. Record the exact delivered version and any later changes during actual handover.
 
+Current update, 30 November: use `Handover_Record_2026-11-30.md` and `Submission_Readiness_2026-11-30.md`. Q10 has two consenting learner trials, 12/12 completed, 10 independently and two assisted; session version unverified. The owner reports in-person demonstration/verbal approval on 27 November; exact shown version and formal Q11 evidence remain incomplete. Costs are finalized on the explicit owner declaration of UGX 0 expenditure/contingency usage and no outstanding obligations, not independently transaction-audited. Actual file transfer/access and authorized closure remain pending. Earlier dated paragraphs are historical; test-copy hashes/results are in `Test_Summary_2026-11-30.md`.
+
 ## Open the website
+
+Latest owner clarification recorded 30 November: in-person review/verbal approval occurred Friday 27 November; exact shown version/features remain unknown and no later-change acceptance inferred. `Handover_Record_2026-11-30.md` separates the reported review from pending file transfer/access and formal Q11 evidence. No written sign-off supplied; do not fill feature-level checklist outcomes from the account.
 
 Keep the complete `website/` folder together. Open `website/index.html` in a modern browser. The three HTML pages, `styles.css` and `guides.js` use relative paths; no build, framework installation, login or internet connection is required for local page content. External documentation links need internet access.
 

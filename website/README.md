@@ -1,6 +1,6 @@
 # DevSOS website
 
-Milestone 2 completes the written content of four troubleshooting guides within the existing three-page HTML, CSS and vanilla JavaScript website. No installation or build step is required. Full platform troubleshooting trials and learner review remain pending.
+Milestone 2 completes the written content of four troubleshooting guides within the existing three-page HTML, CSS and vanilla JavaScript website. No installation or build step is required. Two consenting learner usability trials are recorded as of 30 November 2026; full platform troubleshooting trials and formal acceptance remain pending.
 
 ## Open locally
 
@@ -93,3 +93,9 @@ Not verified: other browsers, physical mobile/tablet devices, screen-reader outp
 5. Disable JavaScript and reload Guides. Confirm all four entries remain readable.
 
 Detailed guide writing and official-source review are now complete for Milestone 2. Full troubleshooting validation and acceptance work remain outstanding as described above. Planning and evidence documents have not been updated to claim completion.
+
+## Current evidence update: 30 November 2026
+
+The original learner/observer exports confirm 12/12 tasks completed, 10 independently and two with assistance. The observer results govern assistance counts; preserve Learner 1's differing self-report and incomplete verification answer. These were navigation/comprehension trials, not proof of command execution or repair. Their tested website version was not recorded. See `../docs/Learner_Evidence_Reconciliation_2026-11-30.md`. Earlier verification sections above remain historical. Current public status wording separates received learner feedback from pending formal acceptance.
+
+This publication includes documentation only. The local HTML/JavaScript status edits and repository-folder clarification remain uncommitted. The 29/30 November test results identify those working copies by hash; they are not new results for the website files in this documentation commit. Formal stakeholder acceptance of later changes remains unestablished.

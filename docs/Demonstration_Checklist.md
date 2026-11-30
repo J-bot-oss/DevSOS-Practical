@@ -2,6 +2,12 @@
 
 Prepared 27 November 2026. **BLANK EXECUTION CHECKLIST — demonstration not yet performed by this record.** Planned final demonstration/handover: 1 December 2026. Mark outcomes only when actually observed; a prior automated pass is not a new demonstration result.
 
+30 November preparation update: learner trials are recorded in `Learner_Evidence_Reconciliation_2026-11-30.md`; they do not fill this demonstration/transfer checklist. Current candidate/status: `Handover_Record_2026-11-30.md`. Formal acceptance remains separate and pending.
+
+Later owner report: an in-person website demonstration and verbal approval occurred. The event date, reviewed version and features demonstrated are unconfirmed; no checklist cells below have been completed from that general report. This checklist remains unexecuted as a detailed record, not evidence that no demonstration occurred.
+
+Latest clarification: the owner confirms Friday 27 November as the actual demonstration/verbal-approval date. Exact shown version/features remain unknown. No checklist cells or acceptance of later changes are inferred from the date; actual file transfer/access still require their own record.
+
 Actual date: __________. Delivered commit/version: __________. Uncommitted changes: __________. Browser/version: __________. OS and CSS viewport: __________. Private observation/evidence reference: __________.
 
 | Step | Expected observation | Actual outcome / issue reference |

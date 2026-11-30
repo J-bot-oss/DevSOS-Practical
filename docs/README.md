@@ -1,7 +1,9 @@
 # Project documents
 
+Latest owner clarification, recorded 30 November: in-person website review/verbal approval by a computing lecturer occurred Friday 27 November. Q11 remains PARTIAL: exact shown version, authority, decision scope/essential-check basis and acceptance of later changes unestablished; no written sign-off. Owner confirms no spending/no unpaid obligations; UGX 0 reported cost and UGX 50,000 unspent planned budget, independently unverified and not revenue/profit. Named details remain private. See `Cost_Reconciliation_2026-11-30.md`, `Requirements_Traceability.md`, `Progress_Update_2026-11-30.md` and `Submission_Readiness_2026-11-30.md`.
+
 The existing Project Charter is preserved in its original location at the project root. An identical local copy is organized under `docs/local/`. Word documents and `docs/local/` are excluded from version control because the charter contains personal identifiers and named individuals.
 
 Add repository-safe planning documents here when they are ready. Review every document for personal information, confidential details and unsupported claims before staging it. The root README summarizes the planned project scope and objectives without those identifiers.
 
-The draft's stakeholder confirmation and formal acceptance remain pending. This repository does not provide evidence of approval, testing, user feedback or completed development.
+Current evidence and limitations are in `Requirements_Traceability.md`, `Test_Summary_2026-11-30.md`, `Progress_Update_2026-11-30.md` and `Submission_Readiness_2026-11-30.md`. Original learner/observer exports establish Q10's two consenting usability trials; observer counts are 12/12 completed, 10 independently and two assisted. See `Learner_Evidence_Reconciliation_2026-11-30.md` for the discrepancy, incomplete command answer and session-version/access limits. Formal acceptance remains pending. Consultation feedback is owner-reported; its record/transcript and exact prepared learner evaluation are missing. Keep originals, recordings, exports and private archives out of the public repository.

@@ -39,3 +39,35 @@ Verified v2 snapshot locations:
 The helper must refuse existing archive/receipt paths. It includes all three earlier evidence folders, the new submission-preparation folder, website files and repository-safe Markdown documents/forms at snapshot time, the private named closure draft, selected original local Word/Excel planning artifacts and the original backup receipt. It excludes ZIP archives, `.git`, debug inspection dumps and unrelated personal artifacts. Original Word/Excel artifacts remain historical originals, not newly reconciled actuals. Private named/planning data makes this a **private assessment backup**, not a public release package.
 
 The v2 receipt records **102 files**, a passing ZIP CRC test and a successful fresh restore/content-hash comparison. The archive checksum and all archived content hashes were reverified during this review. The receipt is stored outside the ZIP. This documentation review makes later portable-path, Pending-status and backup-description edits; those edits are not in the preserved v2 snapshot and require a new version before submission. No off-device copy or upload is implied. Later participant, cost, review, handover or closure records require another versioned snapshot and restore check before submission.
+
+## Submission refresh on 30 November (v3)
+
+New private locations (earlier archives/receipts retained):
+
+- Archive: `docs/local/backups/DevSOS_submission_2026-11-30_v3.zip`.
+- Actual verification receipt: `docs/local/backups/backup-verification-2026-11-30-v3.json`.
+- Helper, original-preservation check, source review and current test/learner reconciliation: `evidence/2026-11-30-submission-reconciliation/`.
+
+The new snapshot includes all current evidence folders (including byte-identical original learner/observer exports), website, public Markdown records/templates, selected original local Word/Excel planning artifacts and private closure draft, root README/ignore rules/charter, and earlier backup receipts. It excludes ZIP archives, `.git`, temporary builds/inspection dumps, credentials and unrelated files. It cannot include the missing prepared learner evaluation or consultation record/transcript/recording. Raw exports and named local artifacts make this private assessment/recovery material.
+
+The helper refuses to overwrite an existing archive or receipt. It records member/source SHA-256 values, tests ZIP CRC, restores into a fresh private directory under the workspace and compares every restored member with its source hash. The receipt is outside the ZIP; its actual results are authoritative for verification and membership. `source-preservation.json` checks the pre-existing private evidence/plans/older archives and original external Excel exports. Later source/document/participant changes require another versioned snapshot; do not relabel this ZIP.
+
+**Still required:** copy this private archive and its receipt to an owner-approved off-device destination; verify matching archive SHA-256 and readable/restorable contents at that destination, and record actual date/access privately. No destination has been agreed and no copy/upload/submission is performed by this preparation task. Clarify private participant-record access and retention before wider assessment distribution. Same-disk verification is separate from off-device recovery and recipient submission access.
+
+## Later 30 November review-record refresh (v4)
+
+The owner-reported in-person review/verbal approval record and current private closure draft are additions after v3. Preserve v3 unchanged; its receipt does not cover these later records/public-document updates.
+
+New private archive: `docs/local/backups/DevSOS_submission_2026-11-30_v4.zip`. Verification receipt: `docs/local/backups/backup-verification-2026-11-30-v4.json`. Helper/checks: `evidence/2026-11-30-owner-reported-review/verify_and_backup.py` and `verification.json`. Use the actual receipt for file count, archive SHA-256, CRC and fresh restore/every-file hash result. The snapshot includes current evidence/public records, the new named private records, learner originals, website and selected local planning artifacts/earlier receipts; ZIPs/Git metadata/temporary outputs are excluded. It is private assessment material, not a public release. Website hashes are checked against the prior tested inventory; this documentation-only update does not imply new browser tests.
+
+Off-device duplication, destination hash/read verification and actual submission/recipient access remain required and unperformed. Later amendments need another versioned snapshot; do not relabel earlier archives or infer event dates/versions from archive timestamps.
+
+## Latest owner clarification snapshot (v5)
+
+The cost/no-unpaid-obligation confirmation and owner-confirmed 27 November demonstration date supersede earlier unknowns. Current private locations: `docs/local/backups/DevSOS_submission_2026-11-30_v5.zip` and `docs/local/backups/backup-verification-2026-11-30-v5.json`. Helper and actual checks: `evidence/2026-11-30-owner-cost-review-clarification/verify_and_backup.py` and `verification.json`. Use the actual receipt for counts, CRC and fresh restore/every-file SHA-256 results. Scope remains current public records/site, private evidence/learner originals/owner accounts, selected local planning/closure artifacts and earlier receipts, excluding ZIPs/Git/temporary outputs. Previous snapshots are preserved; the pre-clarification current closure draft is separately preserved privately. Independent transaction evidence and written stakeholder sign-off are not created by an archive.
+
+Still required before submission: actual handover/access and approved off-device archive-plus-receipt copy, with matching hash/readability verification at that destination. No off-device transfer or submission is performed by this local refresh. No website files changed; historical browser tests are retained rather than presented as new runs.
+
+## Financial finalization snapshot (v6)
+
+The explicit final owner declaration and consistently finalized financial status are captured separately after v5. Current private archive: `docs/local/backups/DevSOS_submission_2026-11-30_v6.zip`; actual verification receipt: `docs/local/backups/backup-verification-2026-11-30-v6.json`. Helper/checks: `evidence/2026-11-30-cost-finalization/verify_and_backup.py` and `verification.json`. Use the actual receipt for membership, SHA-256, CRC and fresh restore/every-file hash outcomes. Earlier originals, declarations and archives remain preserved. Scope/exclusions and private handling are unchanged. No independently audited cost evidence, written approval or reviewed-version identification is created by this snapshot. Off-device archive/receipt copy, destination verification, actual handover/access and submission remain outstanding.
